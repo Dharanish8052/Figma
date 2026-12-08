@@ -75,7 +75,8 @@ code for ss 4:
 
 ## OUTPUT:
 
-![alt text](<Screenshot 2026-12-08 105537.png>)
+<img width="1133" height="700" alt="Screenshot 2026-12-08 105537" src="https://github.com/user-attachments/assets/a602d407-441f-46fa-82d9-7e29a1a163f9" />
+
 
 
 ## RESULT:
