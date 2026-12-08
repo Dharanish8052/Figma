@@ -75,7 +75,7 @@ code for ss 4:
 
 ## OUTPUT:
 
-
+![alt text](<Screenshot 2026-12-08 105537.png>)
 
 
 ## RESULT:
