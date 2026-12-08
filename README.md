@@ -74,7 +74,9 @@ code for ss 4:
 ```
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-04 231301.png>)
+![Uploading Screenshot 2026-12-08 105537.png…]()
+
+
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
