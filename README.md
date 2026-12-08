@@ -74,7 +74,7 @@ code for ss 4:
 ```
 
 ## OUTPUT:
-![Uploading Screenshot 2026-12-08 105537.png…]()
+
 
 
 
