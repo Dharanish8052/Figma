@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saveetha Sports Day App</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="iphone-frame">
+    
+    <!-- ==================== SCREEN 1: HOME ==================== -->
+    <section id="screen-1" class="screen active">
+      <header class="banner-wrap banner-screen1">
+        <img src="saveetha.jpeg" alt="Saveetha Engineering College Banner" class="college-banner" />
+      </header>
+
+      <div class="seal-container">
+        <img src="saveetha 2 (1).png" alt="Saveetha University Logo" class="university-emblem-img" />
+      </div>
+
+      <div class="home-bottom">
+        <h2 class="sports-label">SPORTS DAY EVENT</h2>
+        <button class="maroon-btn" onclick="goToScreen('screen-2')">LOGIN</button>
+        <button class="maroon-btn" onclick="openDirectRegistration()">REGISTER</button>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 2: EVENTS LIST ==================== -->
+    <section id="screen-2" class="screen">
+      
+
+      <div class="screen-body screen2-body">
+        <h2 class="page-heading white-heading">SPORTS DAY EVENTS</h2>
+
+        <ul class="events-list">
+          <li onclick="selectEvent('CRICKET')">CRICKET</li>
+          <li onclick="selectEvent('BADMINTON')">BADMINTON</li>
+          <li onclick="selectEvent('VOLLEY BALL')">VOLLEY BALL</li>
+          <li onclick="selectEvent('100 MTS')">100 MTS</li>
+          <li onclick="selectEvent('200MTS')">200MTS</li>
+          <li onclick="selectEvent('400MTS')">400MTS</li>
+          <li onclick="selectEvent('4*100 RELAY')">4*100 RELAY</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 3: REGISTRATION FORM ==================== -->
+    <section id="screen-3" class="screen">
+     
+
+      <div class="screen-body screen3-body">
+        <h2 class="page-heading dark-heading">EVENT REGISTRATION FORM</h2>
+
+        <form id="registrationForm" onsubmit="submitForm(event)">
+          <div class="field-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" required />
+          </div>
+
+          <div class="field-group">
+            <label for="gender">Gender</label>
+            <select id="gender" required>
+              <option value="" disabled selected></option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="age">Age</label>
+            <input type="number" id="age" min="16" max="40" required />
+          </div>
+
+          <div class="field-group">
+            <label for="regNo">Register Number</label>
+            <input type="text" id="regNo" required />
+          </div>
+
+          <div class="field-group">
+            <label for="department">Department</label>
+            <input type="text" id="department" required />
+          </div>
+
+          <div class="field-group">
+            <label for="mobile">Mobile Number</label>
+            <input type="tel" id="mobile" pattern="[0-9]{10}" title="Enter 10-digit mobile number" required />
+          </div>
+
+          <div class="field-group">
+            <label for="email">Email Id</label>
+            <input type="email" id="email" required />
+          </div>
+
+          <div class="field-group">
+            <label for="eventSelect">Events To Register</label>
+            <select id="eventSelect" required>
+              <option value="" disabled selected>-- Select an Event --</option>
+              <option value="CRICKET">CRICKET</option>
+              <option value="BADMINTON">BADMINTON</option>
+              <option value="VOLLEY BALL">VOLLEY BALL</option>
+              <option value="100 MTS">100 MTS</option>
+              <option value="200MTS">200MTS</option>
+              <option value="400MTS">400MTS</option>
+              <option value="4*100 RELAY">4*100 RELAY</option>
+            </select>
+          </div>
+
+          <div class="register-btn-row">
+            <button type="submit" class="maroon-btn small-maroon">REGISTER</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 4: THANK YOU ==================== -->
+    <section id="screen-4" class="screen">
+     
+
+      <div class="screen-body screen4-body">
+        <div class="thankyou-message">
+          <h2>
+            THANK YOU<br />
+            WE ARE ALL<br />
+            EAGERLY WAITING<br />
+            FOR YOUR<br />
+            PARTICIPATION IN<br />
+            THE SPORTS EVENTS
+          </h2>
+          <div id="user-receipt" class="receipt-badge"></div>
+        </div>
+
+        <div class="contact-section">
+          <p class="contact-title">Contact us</p>
+          <p class="contact-label">E-mail</p>
+          <p class="contact-value">saveethaengineeringcollege@gmail.com</p>
+          <p class="contact-label">phone</p>
+          <p class="contact-value">6369183394</p>
+          <button class="restart-link" onclick="resetAndGoHome()">Back to Home</button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

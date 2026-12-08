@@ -1,0 +1,296 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #1e1e1e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Roboto Condensed', sans-serif;
+}
+
+/* iPhone 17 Viewport Frame */
+.iphone-frame {
+  width: 393px;
+  height: 852px;
+  background: #ffffff;
+  border-radius: 42px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.65);
+  border: 8px solid #111;
+}
+
+/* Screen Toggle */
+.screen {
+  display: none;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  position: relative;
+}
+
+.screen.active {
+  display: flex;
+}
+
+/* ==================== TOP COLLEGE BANNER ==================== */
+.banner-wrap {
+  width: 100%;
+  padding: 14px 12px 6px;
+  background: rgba(255, 255, 255, 0.85);
+  z-index: 10;
+}
+
+.banner-screen1 {
+  background: transparent;
+  padding-top: 22px;
+}
+
+.college-banner {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* ==================== MAROON BUTTONS ==================== */
+.maroon-btn {
+  background-color: #7c1919;
+  color: #ffffff;
+  font-family: 'Oswald', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 6px 34px;
+  border: none;
+  border-radius: 18px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.maroon-btn:hover {
+  background-color: #991f1f;
+  transform: scale(1.03);
+}
+
+.small-maroon {
+  font-size: 26px;
+  padding: 4px 22px;
+  border-radius: 14px;
+}
+
+/* ==================== SCREEN 1: HOME ==================== */
+#screen-1 {
+  background: url('asd.png') center/cover no-repeat;
+  justify-content: space-between;
+  padding-bottom: 65px;
+}
+
+.seal-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.university-emblem-img {
+  width: 225px;
+  height: 225px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.home-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+.sports-label {
+  font-family: 'Oswald', sans-serif;
+  font-size: 20px;
+  color: #5c1010;
+  letter-spacing: 0.5px;
+}
+
+/* ==================== SCREEN 2: EVENTS LIST ==================== */
+#screen-2 {
+  background: 
+    linear-gradient(rgba(10, 15, 25, 0.28), rgba(10, 15, 25, 0.38)),
+    url('qwe.png') center/cover no-repeat;
+}
+
+.screen2-body {
+  padding: 26px 26px;
+}
+
+.page-heading {
+  font-family: 'Oswald', sans-serif;
+  font-size: 26px;
+  letter-spacing: 0.5px;
+  margin-bottom: 34px;
+}
+
+.white-heading {
+  color: #ffffff;
+  text-align: center;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.85);
+}
+
+.events-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.events-list li {
+  font-family: 'Oswald', sans-serif;
+  font-size: 23px;
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.9);
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.events-list li::before {
+  content: "•";
+  font-size: 24px;
+}
+
+.events-list li:hover {
+  color: #ffca28;
+  transform: translateX(8px);
+}
+
+/* ==================== SCREEN 3: REGISTRATION FORM ==================== */
+#screen-3 {
+  background: 
+    linear-gradient(rgba(255, 255, 255, 0.52), rgba(255, 255, 255, 0.58)),
+    url('zxc.png') center/cover no-repeat;
+}
+
+.screen3-body {
+  padding: 14px 26px 20px;
+  overflow-y: auto;
+}
+
+.dark-heading {
+  color: #111111;
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.field-group {
+  margin-bottom: 10px;
+}
+
+.field-group label {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+  color: #111111;
+  margin-bottom: 4px;
+}
+
+.field-group input,
+.field-group select {
+  width: 245px;
+  height: 31px;
+  background-color: rgba(214, 214, 214, 0.92);
+  border: none;
+  padding: 0 10px;
+  font-family: 'Roboto Condensed', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.field-group input:focus,
+.field-group select:focus {
+  outline: 2px solid #7c1919;
+  background-color: #ffffff;
+}
+
+.register-btn-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+/* ==================== SCREEN 4: THANK YOU ==================== */
+#screen-4 {
+  background: 
+    linear-gradient(rgba(240, 240, 240, 0.45), rgba(230, 230, 230, 0.55)),
+    url('rty.png') center/cover no-repeat;
+}
+
+.screen4-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 95px 24px 36px;
+  text-align: center;
+}
+
+.thankyou-message h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 25px;
+  line-height: 1.38;
+  color: #111111;
+  letter-spacing: 0.5px;
+}
+
+.receipt-badge {
+  margin-top: 18px;
+  display: inline-block;
+  background: rgba(124, 25, 25, 0.9);
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.contact-section {
+  color: #111111;
+  line-height: 1.35;
+}
+
+.contact-title {
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.contact-label {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.contact-value {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.restart-link {
+  margin-top: 10px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid #333;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
